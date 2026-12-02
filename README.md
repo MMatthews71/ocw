@@ -63,6 +63,7 @@ Other desktop commands:
 | --- | --- |
 | `npm run desktop` | Builds the app, then runs the production version in a window |
 | `npm run desktop:dist` | Builds an installer for the computer you run it on, into `release/` |
+| `npm run desktop:zip` | Builds a Windows zip (`release/OpenCourse-1.0.0-win.zip`): unzip and double-click `OpenCourse.exe`, no install. Works from any OS |
 
 `desktop:dist` on Windows makes `OpenCourse Setup 1.0.0.exe` (installer) and
 `OpenCourse 1.0.0.exe` (portable, no install). On a Mac it makes a `.dmg`, on Linux

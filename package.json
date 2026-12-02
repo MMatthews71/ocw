@@ -16,7 +16,8 @@
     "android": "npm run build && cap sync android && cap open android",
     "desktop:dev": "node tools/copy-pyodide.mjs && node tools/desktop-dev.mjs",
     "desktop": "npm run build && electron .",
-    "desktop:dist": "npm run build && electron-builder"
+    "desktop:dist": "npm run build && electron-builder",
+    "desktop:zip": "npm run build && electron-builder --win zip --x64 -c.win.signAndEditExecutable=false"
   },
   "dependencies": {
     "@capacitor/android": "6.1.2",
